@@ -1,20 +1,20 @@
 # Random-Generator
 
-Ukázka generování Python kódu pro jednoduchý výpočet.
+A Python example that generates a source snippet for a simple calculation.
 
-## Spuštění
+## Run from source
 
-Použijte Python 3 a spusťte příkazy z kořenové složky repozitáře.
+Use Python 3 and run these commands from the repository root.
 
 ```powershell
 python -m pip install numpy
 python "Random generator.py"
 ```
 
-## Použití
+## Usage
 
-Funkce `generate_code()` vybere dvě čísla a vrátí ukázkový zdrojový kód pro součin zvýšený o 2. Běžné spuštění vrácený text nevypisuje.
+`generate_code()` picks two random numbers and returns Python source for multiplying them and adding 2. Running the script directly discards the returned snippet.
 
-## Licence
+## License
 
 [GNU General Public License v3.0](LICENSE)
